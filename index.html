@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="de">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Pfadfinder-Ideen-Generator</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://rsms.me/inter/inter.css">
+    <style>
+      body {
+        font-family: 'Inter', sans-serif;
+      }
+      /* Custom styles for the range slider thumb */
+      .slider-thumb::-webkit-slider-thumb {
+        -webkit-appearance: none;
+        appearance: none;
+        width: 20px;
+        height: 20px;
+        background: #059669; /* emerald-600 */
+        cursor: pointer;
+        border-radius: 50%;
+        margin-top: -7px; /* Adjust to center on track */
+      }
+
+      .slider-thumb::-moz-range-thumb {
+        width: 20px;
+        height: 20px;
+        background: #059669; /* emerald-600 */
+        cursor: pointer;
+        border-radius: 50%;
+        border: none;
+      }
+      
+      /* Hide print-only elements by default */
+      .print-only {
+        display: none;
+      }
+
+      /* Print Styles */
+      @media print {
+        body {
+          background: none;
+        }
+
+        /* Hide elements that should not be printed */
+        .non-printable {
+          display: none !important;
+        }
+        
+        /* Show elements that should only be printed */
+        .print-only {
+            display: block !important;
+        }
+
+        /* Reset layout for the main content area */
+        main {
+          max-width: 100% !important;
+          padding: 0 !important;
+          margin: 0 !important;
+          box-shadow: none !important;
+        }
+
+        /* Reset shadow and background for the main content box */
+        .printable-container {
+          box-shadow: none !important;
+          background-color: transparent !important;
+          min-height: auto !important;
+          padding: 1rem !important;
+        }
+        
+        .pinboard-print-grid {
+           display: grid;
+           grid-template-columns: repeat(2, 1fr);
+           gap: 1rem;
+        }
+
+        /* Style individual cards for printing */
+        .pin-card-print {
+          box-shadow: none !important;
+          border: 1px solid #e5e7eb; /* tailwind gray-200 */
+          page-break-inside: avoid; /* Prevent cards from splitting across pages */
+        }
+      }
+    </style>
+  <script type="importmap">
+{
+  "imports": {
+    "@google/genai": "https://aistudiocdn.com/@google/genai@^1.28.0",
+    "react-dom/": "https://aistudiocdn.com/react-dom@^19.2.0/",
+    "react": "https://aistudiocdn.com/react@^19.2.0",
+    "react/": "https://aistudiocdn.com/react@^19.2.0/"
+  }
+}
+</script>
+</head>
+  <body class="bg-stone-100">
+    <div id="root"></div>
+  </body>
+</html>

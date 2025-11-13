@@ -1,0 +1,5 @@
+{
+  "name": "Pfadfinder-Ideen-Generator",
+  "description": "Eine App zur Ideenfindung für Pfadfinder Gruppenstunden. Geben Sie Parameter wie Alter, Ort und Jahreszeit ein, um kreative und detaillierte Vorschläge für Ihre nächste Gruppenstunde zu erhalten, unterstützt von der Gemini-API.",
+  "requestFramePermissions": []
+}
